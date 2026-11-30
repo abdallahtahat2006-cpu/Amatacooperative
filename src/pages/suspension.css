@@ -1,0 +1,24 @@
+/* Operix Suspension Mode scoped overrides (loaded only when SUSPENDED is active) */
+html[data-operix-suspension="true"] body {
+  background-color: #FFFFFF;
+  color: #1F3A93;
+  font-family: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, sans-serif;
+}
+
+html[data-operix-suspension="true"] :focus-visible {
+  outline: 2px solid #1F3A93;
+  outline-offset: 2px;
+}
+
+html[data-operix-suspension="true"] ::-webkit-scrollbar-track {
+  background: #FFFFFF;
+}
+
+html[data-operix-suspension="true"] ::-webkit-scrollbar-thumb {
+  background: #B0B7BC;
+  border-radius: 4px;
+}
+
+html[data-operix-suspension="true"] ::-webkit-scrollbar-thumb:hover {
+  background: #1F3A93;
+}
