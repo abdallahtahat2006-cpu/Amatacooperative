@@ -32,7 +32,7 @@ export interface SuspensionReasonContent {
  *    and VITE_SHOW_PORTFOLIO take precedence at build time without code edits.
  * =============================================================================
  */
-export const SUSPENDED: boolean = true;
+export const SUSPENDED: boolean = false;
 
 export const SUSPENSION_REASON: SuspensionReasonKey = 'OUTSTANDING_PAYMENT';
 
